@@ -1,5 +1,7 @@
 """Write the half-asleep bargain with the alarm clock to entry.txt."""
 
+# Entry length: 152 characters, within the 160-character limit.
+
 import os
 from pathlib import Path
 
